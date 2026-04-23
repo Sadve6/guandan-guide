@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>掼蛋入门到精通 - 教学指南</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<div class="hh">
+<div><h1>🃏 掼蛋入门到精通</h1><div class="sub">规则 · 技巧 · 配合 · 实战</div></div>
+</div>
+<nav>
+<button class="nav active" id="tab-rules-btn" onclick="switchTab('rules')">📖 规则入门</button>
+<button class="nav" id="tab-tech-btn" onclick="switchTab('tech')">⚡ 技巧进阶</button>
+<button class="nav" id="tab-team-btn" onclick="switchTab('team')">🤝 配合默契</button>
+<button class="nav" id="tab-trick-btn" onclick="switchTab('trick')">🎯 残局攻略</button>
+</nav>
+</header>
+<main>
+<div id="tab-rules" class="tab on">
+<div class="hero">
+<h2>🎴 掼蛋是什么？</h2>
+<div class="hero-grid">
+<div class="hero-item"><span class="hi">1</span><div><h4>4人成局</h4><p>两副扑克，对家配合，2v2对战</p></div></div>
+<div class="hero-item"><span class="hi">2</span><div><h4>级数渐进</h4><p>从2到A，逐级挑战，级高者先出</p></div></div>
+<div class="hero-item"><span class="hi">3</span><div><h4>灵活牌型</h4><p>单、对、三带二、顺子、炸弹…</p></div></div>
+<div class="hero-item"><span class="hi">4</span><div><h4>配合为王</h4><p>不是单打独斗，是双人配合游戏</p></div></div>
+</div>
+</div>
+
+<div class="section">
+<h2>📋 基本规则</h2>
+<div class="cards-grid">
+<div class="rule-card">
+<h3>🎴 牌型大小</h3>
+<p>单牌：大王 > 小王 > 2 > A > K > Q > J > 10... > 3</p>
+<p>炸弹：四张及以上同点数，炸一切</p>
+<p>同花顺：花色相同的顺子，压炸弹</p>
+<p>天王炸：大王+小王+两个2（最大）</p>
+</div>
+<div class="rule-card">
+<h3>🎯 出牌规则</h3>
+<p>单牌：任意一张单牌</p>
+<p>对子：两张相同点数</p>
+<p>三带二：三个+一对</p>
+<p>顺子：5张连续单牌（不可断牌）</p>
+<p>连对：3个及以上连续对子</p>
+<p>飞机：3个及以上连续三张</p>
+</div>
+<div class="rule-card">
+<h3>🏆 级数体系</h3>
+<p>从2开始，每赢一局升一级</p>
+<p>打到A级需要打过2才算赢</p>
+<p>級数决定谁先出牌</p>
+<p>級数相同，比牌型大小</p>
+</div>
+<div class="rule-card">
+<h3>💥 特殊规则</h3>
+<p>白板：4个王，炸弹</p>
+<p>逢人配：百搭牌，填入任意牌型</p>
+<p>双下：下家升两级</p>
+<p>双夹：输方上台夹心</p>
+<p>水库：当仅剩1张牌时自动报警</p>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>📊 手牌评估表</h2>
+<table class="eval-table">
+<thead><tr><th>牌型</th><th>强势</th><th>弱势</th><th>策略</th></tr></thead>
+<tbody>
+<tr><td>单牌多</td><td>控牌灵活</td><td>被逼单牌</td><td>抢先手</td></tr>
+<tr><td>对子强</td><td>配合方便</td><td>单牌弱</td><td>留单牌</td></tr>
+<tr><td>三不带</td><td>出牌快</td><td>被炸风险</td><td>打蒙</td></tr>
+<tr><td>炸弹多</td><td>王牌</td><td>浪费</td><td>关键时刻</td></tr>
+<tr><td>顺子强</td><td>一跑一收</td><td>怕截断</td><td>算牌</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div id="tab-tech" class="tab">
+<div class="hero"><h2>⚡ 技巧进阶</h2></div>
+<div class="section">
+<h2>🔥 初级技巧</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>一记</h3>
+<p>记住已出的大牌，推算剩余</p>
+</div>
+<div class="tip-card">
+<h3>二看</h3>
+<p>看清局势，判断谁是威胁</p>
+</div>
+<div class="tip-card">
+<h3>三算</h3>
+<p>算对手还剩什么牌</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>🎯 中级技巧</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>诱骗术</h3>
+<p>拆牌引诱对手出炸</p>
+</div>
+<div class="tip-card">
+<h3>配合让牌</h3>
+<p>主动出弱牌，让对家上手</p>
+</div>
+<div class="tip-card">
+<h3>记牌算牌</h3>
+<p>通过已出牌推算剩余</p>
+</div>
+<div class="tip-card">
+<h3>报牌不慌</h3>
+<p>剩1张时报牌，沉着应对</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>👑 高级技巧</h2>
+<div class="tips-grid">
+<div class="tip-card gold">
+<h3>心理博弈</h3>
+<p>用假动作迷惑对手</p>
+</div>
+<div class="tip-card gold">
+<h3>局势阅读</h3>
+<p>判断何时进攻何时防守</p>
+</div>
+<div class="tip-card gold">
+<h3>炸弹时机</h3>
+<p>决定何时用炸</p>
+</div>
+</div>
+</div>
+</div>
+
+<div id="tab-team" class="tab">
+<div class="hero"><h2>🤝 配合默契</h2></div>
+<div class="section">
+<h2>💬 对家暗号</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>主动出牌</h3>
+<p>对家出弱牌=让我来</p>
+</div>
+<div class="tip-card">
+<h3>让牌配合</h3>
+<p>故意出小牌让对家上手</p>
+</div>
+<div class="tip-card">
+<h3>不接信号</h3>
+<p>强牌不出，表示对家来</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>🎯 进攻策略</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>强牌先手</h3>
+<p>有好牌要抢先手</p>
+</div>
+<div class="tip-card">
+<h3>打蒙配合</h3>
+<p>出三不带让对家接</p>
+</div>
+<div class="tip-card">
+<h3>一跑一收</h3>
+<p>出牌+控制=对家收尾</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>🛡️ 防守策略</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>挡对家路</h3>
+<p>截断对手，助对家过牌</p>
+</div>
+<div class="tip-card">
+<h3>不炸强牌</h3>
+<p>保存实力，等时机</p>
+</div>
+<div class="tip-card">
+<h3>配合防守</h3>
+<p>对家强时，不拆拦</p>
+</div>
+</div>
+</div>
+</div>
+
+<div id="tab-trick" class="tab">
+<div class="hero"><h2>🎯 残局攻略</h2></div>
+<div class="section">
+<h2>🏆 残局原则</h2>
+<div class="tips-grid">
+<div class="tip-card">
+<h3>单牌必胜</h3>
+<p>只剩单牌时，最大单牌必赢</p>
+</div>
+<div class="tip-card">
+<h3>炸弹价值</h3>
+<p>残局时炸弹=救命牌</p>
+</div>
+<div class="tip-card">
+<h3>让对家打</h3>
+<p>弱牌让对家出</p>
+</div>
+</div>
+</div>
+<div class="section">
+<h2>⚡ 经典残局解析</h2>
+<div class="cases">
+<div class="case-card">
+<div class="case-title">案例1：单王牌控局</div>
+<p>残局剩2、5、8，对手有王。正确的做法是用2逼出大王，再出5，最后8收尾。</p>
+</div>
+<div class="case-card">
+<div class="case-title">案例2：炸弹最后一击</div>
+<p>对手只剩一炸，我方剩对2、单A。正确的做法是对2先出手，诱炸后再用A收。</p>
+</div>
+<div class="case-card">
+<div class="case-title">案例3：同花顺致命</div>
+<p>对手剩同花顺时，不要用炸弹，尝试用更大的同花顺压制。</p>
+</div>
+</div>
+</div>
+</div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>
